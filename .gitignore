@@ -1,0 +1,7 @@
+bin/
+.gradle/
+build/
+*.class
+.vscode/
+Thumbs.db
+Desktop.ini
