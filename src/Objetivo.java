@@ -4,9 +4,9 @@ public abstract class Objetivo{
     private UUID id;
     private String nome;
 
-    public Habito(String titulo){
+    public Objetivo(String titulo){
         nome = titulo;
         this.id = UUID.randomUUID();
     }
-    public abstract double CalcularProgresso();
+    public abstract double calcularProgresso();
 }

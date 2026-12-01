@@ -4,13 +4,13 @@ public class Meta extends Objetivo{
     private int realizado;
 
     public Meta(String titulo, PeriodoMeta periodo, int alvo){
-        this(titulo);
+        super(titulo);
         this.periodo = periodo;
         this.alvo = alvo;
         this.realizado = 0;
     }
     private void registrarProgresso(int qtd){
-        realizado = realizado + quantidade;
+        realizado = realizado + qtd;
     }
     @Override
     public double calcularProgresso(){
