@@ -11,7 +11,17 @@ public abstract class Objetivo{
             );
         }
         nome = titulo;
-        this.id = UUID.randomUUID();
+        id = UUID.randomUUID();
     }
     public abstract double calcularProgresso();
+
+    public UUID getId(){
+        return id;
+    }
+    public String getNome(){
+        return nome;
+    }
+    public void alterarNome(String nome){
+        this.nome = nome;
+    }
 }
