@@ -2,7 +2,7 @@ import java.time.Duration;
 import java.time.LocalDateTime;
 import java.util.Set;
 
-public class Compromisso extends Atividade{
+public class Compromisso extends Atividade implements Agendavel{
     private LocalDateTime inicio;
     private LocalDateTime fim;
 
@@ -23,9 +23,11 @@ public class Compromisso extends Atividade{
         this.inicio = inicio;
         this.fim = fim;
     }
+    @Override 
     public LocalDateTime getInicio(){
         return inicio;
     }
+    @Override 
     public LocalDateTime getFim(){
         return fim;
     }

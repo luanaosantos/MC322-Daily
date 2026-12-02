@@ -2,7 +2,7 @@ import java.util.UUID;
 import java.util.Set;
 import java.util.HashSet;
 
-public abstract class Atividade {
+public abstract class Atividade implements Concluivel{
     private UUID id;
     private String titulo;
     private String descricao;
