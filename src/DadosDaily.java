@@ -27,28 +27,10 @@ public class DadosDaily {
     public List<Atividade> getAtividades(){
         return atividades;
     }
-    public void adcionarAtividade(Atividade atividade){
-        atividades.add(atividade);
-    }
-    public void removerAtividade(Atividade atividade){
-        atividades.remove(atividade);
-    }
     public List<Objetivo> getObjetivos(){
         return objetivos;
     }
-    public void adcionarObjetivo(Objetivo objetivo){
-        objetivos.add(objetivo);
-    }
-    public void removerObjetivo(Objetivo objetivo){
-        objetivos.remove(objetivo);
-    }
     public List<MeuDia> getPlanejamento(){
         return planejamento;
-    }
-    public void adcionarMeuDia(MeuDia meuDia){
-        planejamento.add(meuDia);
-    }
-    public void removerMeuDia(MeuDia meuDia){
-        planejamento.remove(meuDia);
     }
 }
