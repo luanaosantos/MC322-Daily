@@ -29,16 +29,18 @@ public abstract class Atividade {
         this.tags = new HashSet<>();
 
     }
-
+    
+    public void concluir(){
+        concluida = true;
+    }
+    public void reabrir(){
+        concluida = false;
+    }
     public boolean concluida(){
         return concluida;
     }
-
     public UUID getId() {
         return id;
     }
-
-    public int getDuracaoMinutos(){
-        //Criar função
-    }
+    public abstract int getDuracaoMinutos();
 }
