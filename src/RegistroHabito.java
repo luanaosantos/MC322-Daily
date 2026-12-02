@@ -10,4 +10,7 @@ public class RegistroHabito{
     public boolean foiRealizado(){
         return realizado;
     }
+    public LocalDate getData(){
+        return data;
+    }
 }
