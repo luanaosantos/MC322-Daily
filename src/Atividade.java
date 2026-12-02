@@ -12,4 +12,12 @@ public abstract class Atividade {
     public boolean concluida(){
         return concluida;
     }
+
+    public UUID getId() {
+        return id;
+    }
+
+    public int getDuracaoMinutos(){
+        //Criar função
+    }
 }

@@ -1,18 +1,20 @@
 import java.util.ArrayList;
-import java.util.Comparator;
 import java.util.List;
-import java.util.Objects;
 
 public class OrdenacaoPorPrazo implements EstrategiaOrdenacao {
 
     @Override
     public List<Tarefa> ordenar(List<Tarefa> tarefas) {
-        Objects.requireNonNull(tarefas, "A lista de tarefas não pode ser nula.");
-
         List<Tarefa> resultado = new ArrayList<>(tarefas);
-        // Primeiro aparecem as tarefas com prazo mais próximo.
-        resultado.sort(Comparator.comparing(Tarefa::getPrazo,
-                Comparator.nullsLast(Comparator.naturalOrder())));
+        for (int i = 0; i < resultado.size(); i++) {
+            for (int j = i + 1; j < resultado.size(); j++) {
+                if (resultado.get(i).getPrazo().isAfter(resultado.get(j).getPrazo())) {
+                    Tarefa temp = resultado.get(i);
+                    resultado.set(i, resultado.get(j));
+                    resultado.set(j, temp);
+                }
+            }
+        }
         return resultado;
     }
 }

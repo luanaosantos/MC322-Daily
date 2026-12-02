@@ -4,7 +4,7 @@ public class Preferencias {
 
     public Preferencias() {
         this.temaEscuro = false;
-        this.tempoPadraoMin = 60;
+        this.tempoPadraoMin = 360;
     }
 
     public void definirTema(boolean escuro) {

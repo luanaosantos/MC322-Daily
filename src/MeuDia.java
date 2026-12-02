@@ -21,9 +21,14 @@ public class MeuDia {
 
         // R03: um planejamento não pode conter a mesma atividade mais de uma vez.
         UUID id = atividade.getId();
-        boolean jaAdicionada = atividades.stream()
-                .anyMatch(a -> a.getId().equals(id));
+        boolean jaAdicionada = false;
 
+        for (Atividade a : atividades) {
+            if (a.getId().equals(id)) {
+                jaAdicionada = true;
+                break;
+            }
+        }
         if (!jaAdicionada) {
             atividades.add(atividade);
         }
@@ -37,7 +42,7 @@ public class MeuDia {
     public int calcularDuracaoTotal() {
         int total = 0;
         for (Atividade atividade : atividades) {
-            total = Math.addExact(total, atividade.getDuracaoMinutos());
+            total += atividade.getDuracaoMinutos();
         }
         return total;
     }
