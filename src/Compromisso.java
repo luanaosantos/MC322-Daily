@@ -29,6 +29,7 @@ public class Compromisso extends Atividade{
     public LocalDateTime getFim(){
         return fim;
     }
+    @Override 
     public int getDuracaoMinutos(){
         return (int) Duration.between(inicio, fim).toMinutes();
     }
