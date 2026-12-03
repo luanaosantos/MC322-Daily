@@ -4,7 +4,7 @@ import java.util.List;
 import java.util.Objects;
 import java.util.UUID;
 
-public class MeuDia {
+public class MeuDia implements java.io.Serializable {
     private LocalDate data;
     private int tempoDisponivelMin;
     private List<Atividade> atividades;
@@ -31,6 +31,17 @@ public class MeuDia {
         }
         if (!jaAdicionada) {
             atividades.add(atividade);
+        }
+    }
+
+    public void substituirAtividade(UUID id, Atividade novaAtividade) {
+        Objects.requireNonNull(id, "O identificador não pode ser nulo.");
+        Objects.requireNonNull(novaAtividade, "A atividade não pode ser nula.");
+        for (int i = 0; i < atividades.size(); i++) {
+            if (atividades.get(i).getId().equals(id)) {
+                atividades.set(i, novaAtividade);
+                return;
+            }
         }
     }
 

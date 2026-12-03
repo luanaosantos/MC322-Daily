@@ -1,4 +1,4 @@
-public class Preferencias {
+public class Preferencias implements java.io.Serializable {
     private boolean temaEscuro;
     private int tempoPadraoMin;
 

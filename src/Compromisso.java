@@ -20,8 +20,12 @@ public class Compromisso extends Atividade implements Agendavel{
                 "O horário final não pode ser nulo"
             );
         }
+        validarIntervalo(inicio, fim);
         this.inicio = inicio;
         this.fim = fim;
+    }
+    private void validarIntervalo(LocalDateTime inicio, LocalDateTime fim) {
+        if (!inicio.isBefore(fim)) throw new IllegalArgumentException("O início deve ser anterior ao fim.");
     }
     @Override 
     public LocalDateTime getInicio(){
@@ -46,6 +50,7 @@ public class Compromisso extends Atividade implements Agendavel{
                 "O horário final não pode ser nulo"
             );
         }
+        validarIntervalo(inicio, fim);
         this.inicio = inicio;
         this.fim = fim;
     }

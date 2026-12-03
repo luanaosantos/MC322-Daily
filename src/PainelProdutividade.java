@@ -12,7 +12,9 @@ public class PainelProdutividade {
         return contador;
     }
     public int calcularHabitosRealizados(List<Habito> habitos){
-        return habitos.size();
+        int contador = 0;
+        for (Habito habito : habitos) if (habito.calcularProgresso() >= 1.0) contador++;
+        return contador;
     }
     public int calcularMetasConcluidas(List<Meta> metas){
         int contador = 0;

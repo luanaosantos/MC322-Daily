@@ -1,18 +1,33 @@
-## Getting Started
+# DAILY — Seu dia no seu tempo
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Aplicativo de organização pessoal desenvolvido em Java 17+ com interface JavaFX.
 
-## Folder Structure
+## Requisitos
 
-The workspace contains two folders by default, where:
+- JDK 17 ou superior
+- Maven 3.9 ou superior
+- Conexão com a internet na primeira execução (para baixar as dependências JavaFX)
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## Executar no terminal
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+Na pasta raiz do projeto:
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+```bash
+mvn clean javafx:run
+```
 
-## Dependency Management
+No VS Code, abra a pasta raiz e execute o comando acima no terminal integrado. O JavaFX é baixado pelo Maven; não é necessário adicionar JARs manualmente.
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+## Dados locais
+
+O DAILY grava os dados em `~/.daily/dados.ser` (pasta do usuário). O arquivo é criado automaticamente ao salvar alterações.
+
+## Organização
+
+- `src/`: classes de domínio, serviços, persistência e aplicação JavaFX.
+- `docs/`: diagrama UML e documento de requisitos.
+- `pom.xml`: configuração Maven e dependência JavaFX Controls.
+
+## Observação
+
+O projeto mantém as classes de domínio no pacote padrão para preservar a estrutura original do trabalho. A interface está em `App.java` e utiliza JavaFX Controls.

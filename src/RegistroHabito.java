@@ -1,5 +1,5 @@
 import java.time.*;
-public class RegistroHabito{
+public class RegistroHabito implements java.io.Serializable{
     private LocalDate data;
     private boolean realizado;
 

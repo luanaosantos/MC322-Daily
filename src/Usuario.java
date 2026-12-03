@@ -1,6 +1,6 @@
 import java.util.UUID;
 
-public class Usuario {
+public class Usuario implements java.io.Serializable {
     private UUID id;
     private String nome;
     private Preferencias preferencias;

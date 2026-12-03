@@ -1,7 +1,7 @@
 import java.util.ArrayList;
 import java.util.List;
 
-public class DadosDaily {
+public class DadosDaily implements java.io.Serializable {
     private Usuario usuario;
     private List<Atividade> atividades;
     private List<Objetivo> objetivos;
@@ -19,6 +19,7 @@ public class DadosDaily {
         this.objetivos = new ArrayList<>();
         this.planejamento = new ArrayList<>();
     }
+    public Usuario getUsuario(){ return usuario; }
     public void limpar(){
         atividades.clear();
         objetivos.clear();
