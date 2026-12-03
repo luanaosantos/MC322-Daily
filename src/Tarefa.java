@@ -43,4 +43,12 @@ public class Tarefa extends Atividade {
         }
         this.prioridade = prioridade;
     }
+
+    public Prioridade getPrioridade(){
+        return prioridade;
+    }
+
+    public LocalDate getPrazo(){
+        return  prazo;
+    }
 }
