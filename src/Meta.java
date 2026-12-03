@@ -17,7 +17,7 @@ public class Meta extends Objetivo{
         }
         this.alvo = alvo;
     }
-    private void registrarProgresso(int qtd){
+    public void registrarProgresso(int qtd){
         realizado = realizado + qtd;
     }
     @Override
